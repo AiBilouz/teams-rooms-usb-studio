@@ -1,0 +1,30 @@
+# Compiled binaries & archives (distributed via GitHub Releases)
+*.exe
+*.zip
+*.7z
+
+# Runtime config, logs & downloaded prerequisites (never commit Microsoft/vendor binaries or user config)
+Logs/
+Prerequisites/
+usb_studio_config.json
+*.log
+*.downloading
+
+# Disk images & Windows installation media
+*.iso
+*.wim
+*.esd
+*.swm
+*.vhd
+*.vhdx
+*.msi
+*.cab
+
+# Build / IDE artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
